@@ -22,10 +22,6 @@
 | [Transformer from scratch (CS336)](https://github.com/krishnachaitanya753/Cs336_Assignment_1) | GPT-2 style LM — custom BPE tokenizer, RoPE, RMSNorm, SwiGLU, full training loop |
 | [Reinforcement Learning](https://github.com/krishnachaitanya753/Reinforcement-Learning) | PPO, DQN, REINFORCE, A2C & GRPO implemented from scratch; agents trained on Atari, LunarLander, Pong, Breakout |
 
-## 📊 GitHub stats
-
-![Krishna's GitHub stats](https://github-readme-stats.vercel.app/api?username=krishnachaitanya753&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
 ---
 
 🌐 Portfolio: [krishnachaitanya753.github.io](https://krishnachaitanya753.github.io) · 💼 Open to AI / ML roles
