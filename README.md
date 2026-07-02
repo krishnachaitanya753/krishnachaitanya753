@@ -21,8 +21,6 @@
 |---|---|
 | [Transformer from scratch (CS336)](https://github.com/krishnachaitanya753/Cs336_Assignment_1) | GPT-2 style LM — custom BPE tokenizer, RoPE, RMSNorm, SwiGLU, full training loop |
 | [Reinforcement Learning](https://github.com/krishnachaitanya753/Reinforcement-Learning) | PPO, DQN, REINFORCE, A2C & GRPO implemented from scratch; agents trained on Atari, LunarLander, Pong, Breakout |
-| [Voice Assistant](https://github.com/krishnachaitanya753/voice-assitant) | Low-latency conversational voice agent experiments |
-| [MCQ Generator (NLP)](https://github.com/krishnachaitanya753/MCQ-s-Generator-using-NLP) | Generates multiple-choice questions from any text using BERT, WordNet & ConceptNet |
 
 ## 📊 GitHub stats
 
