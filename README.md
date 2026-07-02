@@ -1,8 +1,9 @@
 # Hi, I'm Krishna Chaitanya 👋
 
-**AI Engineer @ Infosys** — I build AI products end to end: computer vision systems in production, LLM & RAG platforms, and models trained from scratch.
+**AI Engineer @ Infosys** — I build AI products end to end: agents, RAG platforms and production APIs, with models trained and fine-tuned on custom data.
 
-- 🔭 Currently: shipping CV pipelines (detection · segmentation · OCR) for global consumer brands
+- 🔭 Currently: shipping agents, RAG systems and production APIs
+- 🎯 Fine-tuned SLMs with LoRA; worked across LLMs and vision models (SAM · YOLO · GroundingDINO)
 - 🧩 Built a multi-tenant RAG platform used by 20+ internal teams
 - 🧠 I like understanding things below the API layer — I've trained GPT-2 style transformers and written PPO/DQN/GRPO from scratch
 - 🎙️ Exploring low-latency voice agents
